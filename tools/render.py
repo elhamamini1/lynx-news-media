@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """FYNX headline card renderer (1080x1350, Instagram 4:5), black & white.
 
-Usage: python3 render.py spec.json out.png
+Usage: python3 render.py spec.json posts/NAME.png
+  -> with "facts" and "why" lists: writes NAME-1.png, NAME-2.png, NAME-3.png (carousel)
 spec = {
   "tag": "JUST IN",                       # small label above headline
   "headline": "US home sales *plunge 6.2%* in November",  # *word* = highlighted
@@ -79,18 +80,90 @@ def draw_chart(d, box, spec):
             d.text((px, y1 + 12), lab, font=lf, fill=GREY, anchor="mt")
 
 
-def render(spec, out):
+DISCLAIMER = ["NOT FINANCIAL ADVICE", "FOR INFORMATIONAL PURPOSES ONLY"]
+
+
+def header(im, d, page=None):
+    M = 64
+    logo = Image.open(f"{HERE}/logo_white.png")
+    lh = 92
+    logo = logo.resize((int(logo.width * lh / logo.height), lh), Image.LANCZOS)
+    im.paste(logo, (M, 56), logo)
+    d.text((M + logo.width + 22, 56 + lh / 2), "FYNX", font=font(ANTON, 54), fill=WHITE, anchor="lm")
+    df = font(OSWALD, 22, 500)
+    d.text((W - M, 74), DISCLAIMER[0], font=df, fill=GREY, anchor="ra")
+    d.text((W - M, 104), DISCLAIMER[1], font=df, fill=GREY, anchor="ra")
+    if page:
+        d.text((W - M, 140), page, font=font(OSWALD, 22, 500), fill=(110, 110, 110), anchor="ra")
+
+
+def footer(d, spec, swipe=False):
+    M = 64
+    fy = H - 78
+    ff = font(OSWALD, 28, 500)
+    label = "SWIPE FOR MORE" if swipe else "FYNX"
+    lw = ff.getlength(label)
+    d.line([(M, fy), (W / 2 - lw / 2 - 24, fy)], fill=GREY, width=2)
+    d.line([(W / 2 + lw / 2 + 24, fy), (W - M, fy)], fill=GREY, width=2)
+    d.text((W / 2, fy), label, font=ff, fill=GREY, anchor="mm")
+    if spec.get("source"):
+        d.text((W / 2, H - 34), spec["source"], font=font(OSWALD, 22, 400), fill=(110, 110, 110), anchor="mm")
+
+
+def wrap(text, f, maxw):
+    lines, cur = [], ""
+    for w in text.split():
+        t = (cur + " " + w).strip()
+        if cur and f.getlength(t) > maxw:
+            lines.append(cur); cur = w
+        else:
+            cur = t
+    return lines + ([cur] if cur else [])
+
+
+def render_text_slide(spec, title, items, out, page):
+    """Slide 2/3: big title + numbered or bulleted points."""
     im = Image.new("RGB", (W, H), BLACK)
     d = ImageDraw.Draw(im)
     M = 64
-    # logo, top-left: original black mark on its white tile
-    logo = Image.open(f"{HERE}/logo_original.png").convert("RGB")
-    lh = 104
-    logo = logo.resize((lh, lh), Image.LANCZOS)
-    mask = Image.new("L", (lh, lh), 0)
-    ImageDraw.Draw(mask).rounded_rectangle([0, 0, lh - 1, lh - 1], radius=20, fill=255)
-    im.paste(logo, (M, 50), mask)
-    d.text((M + lh + 24, 50 + lh / 2), "FYNX", font=font(ANTON, 54), fill=WHITE, anchor="lm")
+    header(im, d, page)
+    tf = font(ANTON, 96)
+    d.text((M, 230), title.upper(), font=tf, fill=WHITE)
+    _, ct, _, cb = d.textbbox((M, 230), title.upper(), font=tf)
+    d.rectangle([M, cb + 26, M + 140, cb + 36], fill=WHITE)
+    top, bottom = cb + 90, H - 150
+    for size in range(50, 30, -2):
+        bf = font(OSWALD, size, 500)
+        blocks = [wrap(it, bf, W - 2 * M - 70) for it in items]
+        lh = size * 1.32
+        total = sum(len(b) for b in blocks) * lh + (len(blocks) - 1) * size * 0.9
+        if total <= bottom - top:
+            break
+    y = top
+    for i, b in enumerate(blocks):
+        d.text((M, y - size * 0.05), f"{i + 1:02d}", font=font(ANTON, int(size * 0.95)), fill=GREY)
+        for ln in b:
+            d.text((M + 70, y), ln, font=bf, fill=WHITE)
+            y += lh
+        y += size * 0.9
+    footer(d, spec)
+    im.save(out)
+
+
+def render_carousel(spec, prefix):
+    """Writes prefix-1.png (headline), prefix-2.png (facts), prefix-3.png (why it matters)."""
+    outs = [f"{prefix}-1.png", f"{prefix}-2.png", f"{prefix}-3.png"]
+    render(spec, outs[0], swipe=True)
+    render_text_slide(spec, spec.get("facts_title", "The key facts"), spec["facts"], outs[1], "2/3")
+    render_text_slide(spec, spec.get("why_title", "Why it matters"), spec["why"], outs[2], "3/3")
+    return outs
+
+
+def render(spec, out, swipe=False):
+    im = Image.new("RGB", (W, H), BLACK)
+    d = ImageDraw.Draw(im)
+    M = 64
+    header(im, d)
     # chart area
     draw_chart(d, (M, 230, W - M, 640), spec)
     if spec.get("stat"):
@@ -139,18 +212,14 @@ def render(spec, out):
         for (w, hi, ww), xx in zip(line, xs):
             d.text((xx, y), w, font=f, fill=BLACK if hi else WHITE)
         y += lh_
-    # footer
-    fy = H - 78
-    ff = font(OSWALD, 28, 500)
-    label = "FYNX"
-    lw = ff.getlength(label)
-    d.line([(M, fy), (W / 2 - lw / 2 - 24, fy)], fill=GREY, width=2)
-    d.line([(W / 2 + lw / 2 + 24, fy), (W - M, fy)], fill=GREY, width=2)
-    d.text((W / 2, fy), label, font=ff, fill=GREY, anchor="mm")
-    if spec.get("source"):
-        d.text((W / 2, H - 34), spec["source"], font=font(OSWALD, 22, 400), fill=(110, 110, 110), anchor="mm")
+    footer(d, spec, swipe)
     im.save(out)
 
 
 if __name__ == "__main__":
-    render(json.load(open(sys.argv[1])), sys.argv[2])
+    spec = json.load(open(sys.argv[1]))
+    out = sys.argv[2]
+    if spec.get("facts") and spec.get("why"):
+        print("\n".join(render_carousel(spec, out.removesuffix(".png"))))
+    else:
+        render(spec, out); print(out)

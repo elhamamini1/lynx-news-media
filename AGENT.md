@@ -38,7 +38,14 @@ Hard rules:
 - `series` (+ `series_labels`): ONLY if you have real data points (e.g. 5–7 daily closes);
   otherwise give `trend` "up" or "down" and no series.
 - `source`: "Source: <primary outlet or agency>".
+- EVERY post is a 3-slide carousel about the same story. Add to the spec:
+  - `facts`: 3–4 short sentences (max ~20 words each), the key facts and numbers, all sourced.
+  - `why`: 2–3 short sentences, why it matters for people's money, jobs or prices, in plain words.
+  - optional `facts_title` / `why_title` to override "The key facts" / "Why it matters".
+  The renderer adds the logo and the disclaimer "NOT FINANCIAL ADVICE / FOR INFORMATIONAL
+  PURPOSES ONLY" at the top of every slide.
 - Caption (Instagram text), plain language anyone can understand:
+  line 0 (always first): "⚠️ Disclaimer: For informational purposes only. Not financial advice."
   line 1: what happened, with the key number;
   2–3 short sentences: why it matters / what it means for people's money, jobs, or prices;
   "Follow @fynx_finance_ for daily finance, tech & AI news.";
@@ -48,16 +55,17 @@ Hard rules:
 ```
 python3 tools/render.py spec.json posts/YYYY-MM-DD-HHMM.png
 ```
-Look at the PNG (Read it) — text must not overflow or overlap. Fix the headline length if it does.
+This writes YYYY-MM-DD-HHMM-1.png, -2.png, -3.png. Look at all three PNGs (Read them) — text must not overflow or overlap. Fix the headline length if it does.
 Append the entry to `posts/log.json`, commit (author "FYNX Agent"), push to main.
 Wait until `curl -sI https://raw.githubusercontent.com/EA-LA/lynx-news-media/main/posts/<file>`
-returns 200 (retry for up to 2 minutes).
+returns 200 for all three files (retry for up to 2 minutes).
 
 ## 5. Schedule in Metricool (goes live automatically)
 createScheduledPost with blogId 8794534, date = the slot (ISO with -07:00), info:
 ```
 {"autoPublish": true, "draft": false, "descendants": [], "firstCommentText": "",
- "hasNotReadNotes": false, "media": ["<raw.githubusercontent URL>"], "mediaAltText": ["<headline>"],
+ "hasNotReadNotes": false, "media": ["<url -1.png>", "<url -2.png>", "<url -3.png>"],
+ "mediaAltText": ["<headline>", "Key facts: <headline>", "Why it matters: <headline>"],
  "providers": [{"network": "instagram"}],
  "publicationDate": {"dateTime": "<YYYY-MM-DDTHH:MM:00>", "timezone": "America/Boise"},
  "shortener": false, "text": "<caption>",

@@ -83,12 +83,14 @@ def render(spec, out):
     im = Image.new("RGB", (W, H), BLACK)
     d = ImageDraw.Draw(im)
     M = 64
-    # logo, top-left
-    logo = Image.open(f"{HERE}/logo_white.png")
-    lh = 92
-    logo = logo.resize((int(logo.width * lh / logo.height), lh), Image.LANCZOS)
-    im.paste(logo, (M, 56), logo)
-    d.text((M + logo.width + 22, 56 + lh / 2), "FYNX", font=font(ANTON, 54), fill=WHITE, anchor="lm")
+    # logo, top-left: original black mark on its white tile
+    logo = Image.open(f"{HERE}/logo_original.png").convert("RGB")
+    lh = 104
+    logo = logo.resize((lh, lh), Image.LANCZOS)
+    mask = Image.new("L", (lh, lh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, lh - 1, lh - 1], radius=20, fill=255)
+    im.paste(logo, (M, 50), mask)
+    d.text((M + lh + 24, 50 + lh / 2), "FYNX", font=font(ANTON, 54), fill=WHITE, anchor="lm")
     # chart area
     draw_chart(d, (M, 230, W - M, 640), spec)
     if spec.get("stat"):

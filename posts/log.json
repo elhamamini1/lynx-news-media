@@ -1,24 +1,36 @@
 [
-  {
-    "slot": "2026-12-17T11:00:00-07:00",
-    "headline": "Nasdaq jumps 3.5% as Nvidia leads a chip-stock rally on Wall Street",
-    "topic": "markets/chips",
-    "sources": [
-      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-      "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
-      "https://stockanalysis.com/news/nasdaq-100-jumps-nvidia-leads-chip-rebound/"
-    ],
-    "image": "posts/2026-12-17-1100.png"
-  },
-  {
-    "slot": "2026-12-17T12:00:00-07:00",
-    "headline": "Bank of England holds rates at 4% in surprise 5-4 vote as February hike stays possible",
-    "topic": "world/central-banks",
-    "sources": [
-      "https://za.investing.com/news/economy-news/bank-of-england-surprises-with-decision-to-leave-rates-on-hold-4633655",
-      "https://finance.yahoo.com/economy/policy/articles/bank-england-holds-rates-says-120851493.html",
-      "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
-    ],
-    "image": "posts/2026-12-17-1200.png"
-  }
+ {
+  "slot": "2026-12-17T11:00:00-07:00",
+  "headline": "Nasdaq jumps 3.5% as Nvidia leads a chip-stock rally on Wall Street",
+  "topic": "markets/chips",
+  "sources": [
+   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
+   "https://stockanalysis.com/news/nasdaq-100-jumps-nvidia-leads-chip-rebound/"
+  ],
+  "image": "posts/2026-12-17-1100.png"
+ },
+ {
+  "slot": "2026-12-17T12:00:00-07:00",
+  "headline": "Bank of England holds rates at 4% in surprise 5-4 vote as February hike stays possible",
+  "topic": "world/central-banks",
+  "sources": [
+   "https://za.investing.com/news/economy-news/bank-of-england-surprises-with-decision-to-leave-rates-on-hold-4633655",
+   "https://finance.yahoo.com/economy/policy/articles/bank-england-holds-rates-says-120851493.html",
+   "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
+  ],
+  "image": "posts/2026-12-17-1200.png"
+ },
+ {
+  "slot": "2026-12-17T16:00:00-07:00",
+  "headline": "Micron revenue more than quadruples to a record $63.6 billion on AI memory demand",
+  "topic": "tech/earnings",
+  "sources": [
+   "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+   "https://www.benzinga.com/markets/earnings/26/12/64277691/micron-earnings-q1-fy2027",
+   "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726",
+   "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+  ],
+  "image": "posts/2026-12-17-1600.png"
+ }
 ]

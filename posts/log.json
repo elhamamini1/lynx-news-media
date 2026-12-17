@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "slot": "2026-12-17T11:00:00-07:00",
+    "headline": "Nasdaq jumps 3.5% as Nvidia leads a chip-stock rally on Wall Street",
+    "topic": "markets/chips",
+    "sources": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
+      "https://stockanalysis.com/news/nasdaq-100-jumps-nvidia-leads-chip-rebound/"
+    ],
+    "image": "posts/2026-12-17-1100.png"
+  }
+]

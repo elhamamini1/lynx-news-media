@@ -9,5 +9,16 @@
       "https://stockanalysis.com/news/nasdaq-100-jumps-nvidia-leads-chip-rebound/"
     ],
     "image": "posts/2026-12-17-1100.png"
+  },
+  {
+    "slot": "2026-12-17T12:00:00-07:00",
+    "headline": "Bank of England holds rates at 4% in surprise 5-4 vote as February hike stays possible",
+    "topic": "world/central-banks",
+    "sources": [
+      "https://za.investing.com/news/economy-news/bank-of-england-surprises-with-decision-to-leave-rates-on-hold-4633655",
+      "https://finance.yahoo.com/economy/policy/articles/bank-england-holds-rates-says-120851493.html",
+      "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
+    ],
+    "image": "posts/2026-12-17-1200.png"
   }
 ]

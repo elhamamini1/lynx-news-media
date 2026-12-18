@@ -3,10 +3,10 @@
 Each run publishes ONE Instagram post to @fynx_finance_ through Metricool.
 Brand: Metricool blogId `8794534`, timezone `America/Boise`, network `instagram` only.
 
-## Daily slots (America/Boise)
-07:00 · 09:00 · 11:00 · 12:00 · 14:00 · 16:00 — every day, weekends included.
-A run fires about 20 minutes before its slot and schedules the post AT that slot
-(the next top-of-hour slot from this list after the current time).
+## Daily slot (America/Boise)
+ONE post per day at 09:00 — every day, weekends included. Quality over quantity.
+The run fires about 20 minutes before (08:38) and schedules the post AT 09:00 that day.
+If today's 09:00 post already exists, stop.
 Never schedule anything before 2026-12-12 12:00 America/Boise.
 
 ## 1. Avoid duplicates
@@ -15,11 +15,14 @@ Metricool getScheduledPosts for today. If the slot already has a post, stop.
 Never repeat a story already in the last 3 days of the log.
 
 ## 2. Pick the story
-Search the web (several searches, mode standard; extended for very recent news) for the
-most important news of the last ~12 hours across: markets & macro (Fed, inflation, jobs,
-indexes, oil, gold, bonds, FX, crypto), big tech, AI, and world markets.
-Choose the one story people most need to know right now. Rotate topics across the day:
-don't post the same category twice in a row if a strong alternative exists.
+Search the web (several searches, mode extended) for the most important news of the last
+~24 hours across: markets & macro (Fed, inflation, jobs, indexes, oil, gold, bonds, FX,
+crypto), big tech, AI, and world markets.
+This is the ONLY post of the day, so choose the single most important, high-impact story
+people most need to know (a big market move, central-bank decision, major data release,
+major earnings, or a big AI/tech development). Skip minor or niche stories. Cross-check
+every number against at least two sources and take extra care with the writing and image.
+Avoid posting the same category as yesterday if an equally strong alternative exists.
 
 Hard rules:
 - Real, confirmed news only: the core fact must appear in at least TWO reputable outlets

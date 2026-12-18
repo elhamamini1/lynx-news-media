@@ -32,5 +32,19 @@
    "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
   ],
   "image": "posts/2026-12-17-1600.png"
+ },
+ {
+  "slot": "2026-12-18T09:00:00-07:00",
+  "headline": "Bank of Japan lifts its key interest rate to a 31-year high of 1.5%",
+  "topic": "world/central-banks",
+  "sources": [
+   "https://stockanalysis.com/news/boj-raises-rates-december-2026/",
+   "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026",
+   "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403",
+   "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/",
+   "https://tradingeconomics.com/japan/interest-rate/news/511284",
+   "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+  ],
+  "image": "posts/2026-12-18-0900.png"
  }
 ]

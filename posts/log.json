@@ -46,5 +46,17 @@
    "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
   ],
   "image": "posts/2026-12-18-0900.png"
+ },
+ {
+  "slot": "2026-12-19T09:00:00-07:00",
+  "headline": "S&P 500 climbs 1.5% to 7,301, capping a 3.3% weekly gain for Wall Street",
+  "topic": "markets/weekly",
+  "sources": [
+   "https://www.wptf.com/2026/12/18/20112/",
+   "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+   "https://ceoeconomy.com/article/nyse-market-close-2026-12-18",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
+  ],
+  "image": "posts/2026-12-19-0900.png"
  }
 ]

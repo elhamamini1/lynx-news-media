@@ -58,5 +58,17 @@
    "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
   ],
   "image": "posts/2026-12-19-0900.png"
+ },
+ {
+  "slot": "2026-12-20T09:00:00-07:00",
+  "headline": "Congress votes to ban Chinese cars from the US for at least 15 years",
+  "topic": "world/autos-trade",
+  "sources": [
+   "https://abcnews.com/Technology/wireStory/congress-votes-ban-chinese-vehicles-15-years-boon-139017696",
+   "https://fortune.com/2026/12/17/congress-ban-chinese-cars-us-automakers-detroit/",
+   "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
+   "https://www.jalopnik.com/2350381/congress-passes-bill-banning-chinese-vehicles/"
+  ],
+  "image": "posts/2026-12-20-0900.png"
  }
 ]

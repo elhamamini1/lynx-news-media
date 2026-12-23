@@ -94,5 +94,17 @@
    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
   ],
   "image": "posts/2026-12-22-0900.png"
+ },
+ {
+  "slot": "2026-12-23T09:00:00-07:00",
+  "headline": "US core inflation climbs to 3.4% in November, its highest level since 2023",
+  "topic": "macro/inflation",
+  "sources": [
+   "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report",
+   "https://www.stocktitan.net/articles/november-2026-pce-inflation-report",
+   "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
+   "https://www.advisorperspectives.com/dshort/updates/2026/12/23/inflation-pce-price-index-november-2026"
+  ],
+  "image": "posts/2026-12-23-0900.png"
  }
 ]

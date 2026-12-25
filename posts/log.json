@@ -1,122 +1,133 @@
 [
- {
-  "slot": "2026-12-17T11:00:00-07:00",
-  "headline": "Nasdaq jumps 3.5% as Nvidia leads a chip-stock rally on Wall Street",
-  "topic": "markets/chips",
-  "sources": [
-   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-   "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
-   "https://stockanalysis.com/news/nasdaq-100-jumps-nvidia-leads-chip-rebound/"
-  ],
-  "image": "posts/2026-12-17-1100.png"
- },
- {
-  "slot": "2026-12-17T12:00:00-07:00",
-  "headline": "Bank of England holds rates at 4% in surprise 5-4 vote as February hike stays possible",
-  "topic": "world/central-banks",
-  "sources": [
-   "https://za.investing.com/news/economy-news/bank-of-england-surprises-with-decision-to-leave-rates-on-hold-4633655",
-   "https://finance.yahoo.com/economy/policy/articles/bank-england-holds-rates-says-120851493.html",
-   "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
-  ],
-  "image": "posts/2026-12-17-1200.png"
- },
- {
-  "slot": "2026-12-17T16:00:00-07:00",
-  "headline": "Micron revenue more than quadruples to a record $63.6 billion on AI memory demand",
-  "topic": "tech/earnings",
-  "sources": [
-   "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
-   "https://www.benzinga.com/markets/earnings/26/12/64277691/micron-earnings-q1-fy2027",
-   "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726",
-   "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
-  ],
-  "image": "posts/2026-12-17-1600.png"
- },
- {
-  "slot": "2026-12-18T09:00:00-07:00",
-  "headline": "Bank of Japan lifts its key interest rate to a 31-year high of 1.5%",
-  "topic": "world/central-banks",
-  "sources": [
-   "https://stockanalysis.com/news/boj-raises-rates-december-2026/",
-   "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026",
-   "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403",
-   "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/",
-   "https://tradingeconomics.com/japan/interest-rate/news/511284",
-   "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-  ],
-  "image": "posts/2026-12-18-0900.png"
- },
- {
-  "slot": "2026-12-19T09:00:00-07:00",
-  "headline": "S&P 500 climbs 1.5% to 7,301, capping a 3.3% weekly gain for Wall Street",
-  "topic": "markets/weekly",
-  "sources": [
-   "https://www.wptf.com/2026/12/18/20112/",
-   "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-   "https://ceoeconomy.com/article/nyse-market-close-2026-12-18",
-   "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
-  ],
-  "image": "posts/2026-12-19-0900.png"
- },
- {
-  "slot": "2026-12-20T09:00:00-07:00",
-  "headline": "Congress votes to ban Chinese cars from the US for at least 15 years",
-  "topic": "world/autos-trade",
-  "sources": [
-   "https://abcnews.com/Technology/wireStory/congress-votes-ban-chinese-vehicles-15-years-boon-139017696",
-   "https://fortune.com/2026/12/17/congress-ban-chinese-cars-us-automakers-detroit/",
-   "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
-   "https://www.jalopnik.com/2350381/congress-passes-bill-banning-chinese-vehicles/"
-  ],
-  "image": "posts/2026-12-20-0900.png"
- },
- {
-  "slot": "2026-12-21T09:00:00-07:00",
-  "headline": "US Senate passes AI chip export curbs on China; House vote expected Monday",
-  "topic": "tech/ai-chips-policy",
-  "sources": [
-   "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html",
-   "https://www.yahoo.com/news/politics/articles/us-senate-passes-chip-export-014628027.html",
-   "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
-   "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking"
-  ],
-  "image": "posts/2026-12-21-0900.png"
- },
- {
-  "slot": "2026-12-22T09:00:00-07:00",
-  "headline": "Anthropic and OpenAI launch rival new AI models on the same day",
-  "topic": "ai/models",
-  "sources": [
-   "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
-   "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-   "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
-  ],
-  "image": "posts/2026-12-22-0900.png"
- },
- {
-  "slot": "2026-12-23T09:00:00-07:00",
-  "headline": "US core inflation climbs to 3.4% in November, its highest level since 2023",
-  "topic": "macro/inflation",
-  "sources": [
-   "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report",
-   "https://www.stocktitan.net/articles/november-2026-pce-inflation-report",
-   "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
-   "https://www.advisorperspectives.com/dshort/updates/2026/12/23/inflation-pce-price-index-november-2026"
-  ],
-  "image": "posts/2026-12-23-0900.png"
- },
- {
-  "slot": "2026-12-24T09:00:00-07:00",
-  "headline": "US and China extend their trade truce by six months to July 10, 2027",
-  "topic": "world/trade",
-  "sources": [
-   "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says",
-   "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-   "https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10",
-   "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
-  ],
-  "image": "posts/2026-12-24-0900.png"
- }
+  {
+    "slot": "2026-12-17T11:00:00-07:00",
+    "headline": "Nasdaq jumps 3.5% as Nvidia leads a chip-stock rally on Wall Street",
+    "topic": "markets/chips",
+    "sources": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
+      "https://stockanalysis.com/news/nasdaq-100-jumps-nvidia-leads-chip-rebound/"
+    ],
+    "image": "posts/2026-12-17-1100.png"
+  },
+  {
+    "slot": "2026-12-17T12:00:00-07:00",
+    "headline": "Bank of England holds rates at 4% in surprise 5-4 vote as February hike stays possible",
+    "topic": "world/central-banks",
+    "sources": [
+      "https://za.investing.com/news/economy-news/bank-of-england-surprises-with-decision-to-leave-rates-on-hold-4633655",
+      "https://finance.yahoo.com/economy/policy/articles/bank-england-holds-rates-says-120851493.html",
+      "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
+    ],
+    "image": "posts/2026-12-17-1200.png"
+  },
+  {
+    "slot": "2026-12-17T16:00:00-07:00",
+    "headline": "Micron revenue more than quadruples to a record $63.6 billion on AI memory demand",
+    "topic": "tech/earnings",
+    "sources": [
+      "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+      "https://www.benzinga.com/markets/earnings/26/12/64277691/micron-earnings-q1-fy2027",
+      "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726",
+      "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    ],
+    "image": "posts/2026-12-17-1600.png"
+  },
+  {
+    "slot": "2026-12-18T09:00:00-07:00",
+    "headline": "Bank of Japan lifts its key interest rate to a 31-year high of 1.5%",
+    "topic": "world/central-banks",
+    "sources": [
+      "https://stockanalysis.com/news/boj-raises-rates-december-2026/",
+      "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026",
+      "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403",
+      "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/",
+      "https://tradingeconomics.com/japan/interest-rate/news/511284",
+      "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    ],
+    "image": "posts/2026-12-18-0900.png"
+  },
+  {
+    "slot": "2026-12-19T09:00:00-07:00",
+    "headline": "S&P 500 climbs 1.5% to 7,301, capping a 3.3% weekly gain for Wall Street",
+    "topic": "markets/weekly",
+    "sources": [
+      "https://www.wptf.com/2026/12/18/20112/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+      "https://ceoeconomy.com/article/nyse-market-close-2026-12-18",
+      "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
+    ],
+    "image": "posts/2026-12-19-0900.png"
+  },
+  {
+    "slot": "2026-12-20T09:00:00-07:00",
+    "headline": "Congress votes to ban Chinese cars from the US for at least 15 years",
+    "topic": "world/autos-trade",
+    "sources": [
+      "https://abcnews.com/Technology/wireStory/congress-votes-ban-chinese-vehicles-15-years-boon-139017696",
+      "https://fortune.com/2026/12/17/congress-ban-chinese-cars-us-automakers-detroit/",
+      "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
+      "https://www.jalopnik.com/2350381/congress-passes-bill-banning-chinese-vehicles/"
+    ],
+    "image": "posts/2026-12-20-0900.png"
+  },
+  {
+    "slot": "2026-12-21T09:00:00-07:00",
+    "headline": "US Senate passes AI chip export curbs on China; House vote expected Monday",
+    "topic": "tech/ai-chips-policy",
+    "sources": [
+      "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html",
+      "https://www.yahoo.com/news/politics/articles/us-senate-passes-chip-export-014628027.html",
+      "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+      "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking"
+    ],
+    "image": "posts/2026-12-21-0900.png"
+  },
+  {
+    "slot": "2026-12-22T09:00:00-07:00",
+    "headline": "Anthropic and OpenAI launch rival new AI models on the same day",
+    "topic": "ai/models",
+    "sources": [
+      "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+      "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+    ],
+    "image": "posts/2026-12-22-0900.png"
+  },
+  {
+    "slot": "2026-12-23T09:00:00-07:00",
+    "headline": "US core inflation climbs to 3.4% in November, its highest level since 2023",
+    "topic": "macro/inflation",
+    "sources": [
+      "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report",
+      "https://www.stocktitan.net/articles/november-2026-pce-inflation-report",
+      "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
+      "https://www.advisorperspectives.com/dshort/updates/2026/12/23/inflation-pce-price-index-november-2026"
+    ],
+    "image": "posts/2026-12-23-0900.png"
+  },
+  {
+    "slot": "2026-12-24T09:00:00-07:00",
+    "headline": "US and China extend their trade truce by six months to July 10, 2027",
+    "topic": "world/trade",
+    "sources": [
+      "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says",
+      "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
+      "https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10",
+      "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+    ],
+    "image": "posts/2026-12-24-0900.png"
+  },
+  {
+    "slot": "2026-12-25T09:00:00-07:00",
+    "headline": "Wall Street closes higher on Christmas Eve as the Dow ends at 50,539",
+    "topic": "markets/stocks",
+    "sources": [
+      "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+      "https://pro.thestreet.com/stock-market-today/2026-12-24",
+      "https://finance.yahoo.com/markets/stocks/articles/dow-jumps-400-points-wall-160424166.html"
+    ],
+    "image": "posts/2026-12-25-0900.png"
+  }
 ]
